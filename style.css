@@ -1,9 +1,9 @@
 :root {
-    --bg: #0a0f2c;
-    --card: #11184a;
-    --accent: #2b3cff;
-    --text: #ffffff;
-    --muted: #c7c9ff;
+    --bg: #f3f6db;
+    --card: #ede394;
+    --accent: #939c58;
+    --text: #5f6206;
+    --muted: #948f59;
 }
 
 * {
